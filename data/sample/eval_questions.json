@@ -1,0 +1,114 @@
+[
+  {
+    "question": "Why are dot products scaled in attention?",
+    "document": "attention.pdf",
+    "evidence": [
+      "divided by the square root of the key dimension"
+    ]
+  },
+  {
+    "question": "What is the benefit of using several attention heads?",
+    "document": "attention.pdf",
+    "evidence": [
+      "different heads can specialise in different relationships"
+    ]
+  },
+  {
+    "question": "How does a transformer know the order of words?",
+    "document": "attention.pdf",
+    "evidence": [
+      "Positional encodings are added to the token embeddings"
+    ]
+  },
+  {
+    "question": "Why is self-attention expensive for long inputs?",
+    "document": "attention.pdf",
+    "evidence": [
+      "grow quadratically with sequence length"
+    ]
+  },
+  {
+    "question": "What problem do recurrent networks have with distant context?",
+    "document": "attention.pdf",
+    "evidence": [
+      "weakens long-range dependencies"
+    ]
+  },
+  {
+    "question": "Can the knowledge base change without retraining?",
+    "document": "rag.pdf",
+    "evidence": [
+      "can be updated without retraining the model"
+    ]
+  },
+  {
+    "question": "What goes wrong if passages are cut too big?",
+    "document": "rag.pdf",
+    "evidence": [
+      "dilute the embedding with unrelated material"
+    ]
+  },
+  {
+    "question": "How are keyword and vector rankings merged?",
+    "document": "rag.pdf",
+    "evidence": [
+      "Reciprocal rank fusion combines the two rankings"
+    ]
+  },
+  {
+    "question": "Why not run a cross-encoder on every document?",
+    "document": "rag.pdf",
+    "evidence": [
+      "too slow to run over a whole collection"
+    ]
+  },
+  {
+    "question": "Does a citation guarantee a claim is true?",
+    "document": "rag.pdf",
+    "evidence": [
+      "a citation does not prove that the passage actually supports the claim"
+    ]
+  },
+  {
+    "question": "How is MRR computed?",
+    "document": "evaluation.pdf",
+    "evidence": [
+      "one divided by the position of the first relevant result"
+    ]
+  },
+  {
+    "question": "Why might a hand-written benchmark favour BM25?",
+    "document": "evaluation.pdf",
+    "evidence": [
+      "tend to reuse its words, which flatters keyword search"
+    ]
+  },
+  {
+    "question": "Why is accuracy deceptive on rare events?",
+    "document": "class-imbalance.pdf",
+    "evidence": [
+      "a model that always predicts negative"
+    ]
+  },
+  {
+    "question": "How does SMOTE create synthetic samples?",
+    "document": "class-imbalance.pdf",
+    "evidence": [
+      "interpolating between a minority example"
+    ]
+  },
+  {
+    "question": "When should oversampling be applied to avoid leakage?",
+    "document": "class-imbalance.pdf",
+    "evidence": [
+      "applied only to the training split"
+    ]
+  },
+  {
+    "question": "Which loss focuses training on difficult cases?",
+    "document": "class-imbalance.pdf",
+    "evidence": [
+      "Focal loss reduces the weight of easy examples"
+    ]
+  }
+]
